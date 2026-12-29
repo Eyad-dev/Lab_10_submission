@@ -131,10 +131,13 @@ body {
   gap: 0.3rem;
   font-size: 0.85rem;
   color: var(--muted);
+  min-width: 0;
 }
 
 .form input,
 .form textarea {
+  width: 100%;
+  min-width: 0;
   background: var(--surface-alt);
   border: 1px solid var(--border);
   border-radius: 0.45rem;
